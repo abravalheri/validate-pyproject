@@ -1,0 +1,1 @@
+`dependency-groups.dev[1]` must be valid exactly by one definition

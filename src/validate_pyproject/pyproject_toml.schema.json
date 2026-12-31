@@ -76,6 +76,7 @@
               },
               {
                 "type": "object",
+                "required": ["include-group"],
                 "additionalProperties": false,
                 "properties": {
                   "include-group": {
